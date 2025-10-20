@@ -1,0 +1,6 @@
+@GSearch.Crawler_HostAddress = http://localhost:5169
+
+GET {{GSearch.Crawler_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

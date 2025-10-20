@@ -1,0 +1,6 @@
+@GSearch.SearchApi_HostAddress = http://localhost:5223
+
+GET {{GSearch.SearchApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
